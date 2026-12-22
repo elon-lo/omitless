@@ -1,0 +1,80 @@
+{
+  "id": "cn-air-caac-baggage-guide",
+  "title": "航空旅行常识：行李",
+  "kind": "official_rule",
+  "authority": "中国民用航空局",
+  "transportation": "AIR",
+  "carrier_code": "",
+  "source_url": "https://www.caac.gov.cn/INDEX/HLFW/HKLXCS/202303/t20230316_217597.html",
+  "archive_url": null,
+  "document_version": "2023-03-16 航空旅行常识",
+  "effective_from": "2023-03-16",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "4224a95dd9ea8ab89648ac11426405566d519b66618008bb2318bc1d88692925",
+  "entries": [
+    {
+      "id": "fire",
+      "section": "三、随身携带及托运物品要求",
+      "article": "【禁止随身携带及托运的物品】注意事项",
+      "page": null,
+      "topics": [
+        "FIRE"
+      ],
+      "text": "火种（包括各类点火装置），如打火机、火柴、点烟器、镁棒（打火石）、自热食品等不能随身携带和托运。"
+    },
+    {
+      "id": "walking-stick",
+      "section": "三、随身携带及托运物品要求",
+      "article": "【禁止随身携带但可以作为行李托运的物品】注意事项",
+      "page": null,
+      "topics": [
+        "MOBILITY",
+        "CAMPING"
+      ],
+      "text": "普通拐杖可随身携带也可托运；但如将登山杖用作拐杖，则需要托运。"
+    },
+    {
+      "id": "wheelchair-battery",
+      "section": "三、随身携带及托运物品要求",
+      "article": "【锂电池、充电宝】第2项",
+      "page": null,
+      "topics": [
+        "MOBILITY"
+      ],
+      "text": "2.电动轮椅或类似代步工具中的锂电池，额定功率不得超过300Wh，并且最多可携带一个额定功率不超过300Wh或两个额定功率分别不超过160Wh的备用电池。"
+    },
+    {
+      "id": "e-cigarette",
+      "section": "三、随身携带及托运物品要求",
+      "article": "【锂电池、充电宝】第3项",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "3.内含锂电池的便携电子吸烟装置，如：电子香烟、电子烟、电子雪茄、电子烟斗、个人喷雾器、个人电子尼古丁输入系统等，可随身携带，不可托运。锂电池、烟油分别按照充电宝锂电池和液态物品相关规定运输。"
+    },
+    {
+      "id": "battery-notes",
+      "section": "三、随身携带及托运物品要求",
+      "article": "【锂电池、充电宝】注意事项第1–2项",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "1.仅允许在手提行李中携带备用锂电池，并须对备用锂电池做好单个保护措施，以防短路。2.旅客所携带的锂电池、充电宝的标识须全面、清晰且易于辨识。额定能量超过160Wh的锂电池、充电宝不可携带。"
+    },
+    {
+      "id": "liquid-container",
+      "section": "三、随身携带及托运物品要求",
+      "article": "【液态物品】注意事项第1项",
+      "page": null,
+      "topics": [
+        "LIQUID"
+      ],
+      "text": "1.“随身携带少量旅行自用的化妆品，每种化妆品限带一件，其容器容积不得超过100毫升”指的是盛放化妆品的容器的大小不得超过100毫升，而不是指容器内的物质的多少。此规定请旅客特别注意。"
+    }
+  ]
+}

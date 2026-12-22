@@ -1,0 +1,39 @@
+{
+  "id": "cn-air-mf-dangerous-goods",
+  "title": "厦门航空危险品运输规定",
+  "kind": "official_rule",
+  "authority": "厦门航空",
+  "transportation": "AIR",
+  "carrier_code": "MF",
+  "source_url": "https://rescms.xiamenair.cn/brandnew_CN/travel-transport-danger.html",
+  "archive_url": null,
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "5563790670bf3114a3b4bfa2644c43673e5360144ae77b28f2fbf5bc72c22e09",
+  "entries": [
+    {
+      "id": "power-bank-3c",
+      "section": "二、作为行李运输的锂电池的规定",
+      "article": "二",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "根据民航局文件通知，自2025年6月28日起“禁止旅客携带没有3C标识、3C标识不清晰、已被召回型号或批次的充电宝乘坐境内航班”，相关召回信息，旅客可在“国家市场监督管理总局缺陷产品召回技术中心”官方网站“消费品召回”栏目查询，查询网址https://www.samrdprc.org.cn/。请旅客不要携带上述充电宝，否则由此造成的后果和责任由旅客自行承担。"
+    },
+    {
+      "id": "spare-battery-table",
+      "section": "三、锂电池和锂电池驱动设备作为行李运输一览表",
+      "article": "个人自用消费品设备的备用电池（移动电源）",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "个人自用消费品设备的备用电池（移动电源）\n≦2g或≦100Wh\n手提\n*\n充电宝每人2个\n-----\n单个保护\n-----\n100Wh~160Wh\n每人2块\n经营人批准"
+    }
+  ]
+}

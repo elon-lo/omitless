@@ -1,0 +1,7 @@
+{"event":"progress","data":{"requestId":"00000000-0000-0000-0000-000000000001","stage":"STARTED","message":"已受理生成请求"}}
+{"event":"progress","data":{"requestId":"00000000-0000-0000-0000-000000000001","stage":"WEATHER","message":"正在查询目的地天气"}}
+{"event":"progress","data":{"requestId":"00000000-0000-0000-0000-000000000001","stage":"KNOWLEDGE","message":"正在整理运输规则"}}
+{"event":"progress","data":{"requestId":"00000000-0000-0000-0000-000000000001","stage":"GENERATING","message":"正在生成行李清单"}}
+{"event":"progress","data":{"requestId":"00000000-0000-0000-0000-000000000001","stage":"SAVING","message":"正在保存行李计划"}}
+{"event":"result","data":{"requestId":"00000000-0000-0000-0000-000000000001","plan":{"id":"42","items":[{"id":"1","name":"身份证","category":"ID_CARD","section":"ESSENTIAL_CARRY","quantity":2,"audience":["ADULT"],"state":"TO_PACK","origin":"AI","recommendationNote":"","citations":[],"sortOrder":0}]}}}
+{"event":"error","data":{"requestId":"00000000-0000-0000-0000-000000000001","code":"GENERATION_FAILED","message":"暂时无法生成，请稍后重试","retryable":true}}

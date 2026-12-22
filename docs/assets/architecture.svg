@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 620" width="1080" height="620" font-family="Helvetica, Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" fill="#333333" text-anchor="middle">
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#555555"/></marker></defs>
+<rect width="1080" height="620" fill="#ffffff"/>
+<rect x="380" y="30" width="240" height="60" rx="7" fill="#dae8fc" stroke="#6c8ebf"/>
+<text x="500.0" y="56.0" font-size="14" font-weight="bold">Web 前端</text>
+<text x="500.0" y="76.0" font-size="12">omitless-web · React</text>
+<rect x="230" y="160" width="540" height="150" rx="7" fill="#ffffff" stroke="#82b366"/>
+<text x="500.0" y="184" font-size="14" font-weight="bold">业务网关</text>
+<text x="500.0" y="202" font-size="12">omitless-server · Spring Boot</text>
+<rect x="245" y="215" width="160" height="75" rx="7" fill="#d5e8d4" stroke="#82b366"/>
+<text x="325.0" y="248.5" font-size="14" font-weight="bold">清单生成</text>
+<text x="325.0" y="268.5" font-size="12">校验、限流、SSE 转发</text>
+<rect x="420" y="215" width="160" height="75" rx="7" fill="#d5e8d4" stroke="#82b366"/>
+<text x="500.0" y="248.5" font-size="14" font-weight="bold">计划管理</text>
+<text x="500.0" y="268.5" font-size="12">保存、查询、编辑清单</text>
+<rect x="595" y="215" width="160" height="75" rx="7" fill="#d5e8d4" stroke="#82b366"/>
+<text x="675.0" y="248.5" font-size="14" font-weight="bold">清单助手</text>
+<text x="675.0" y="268.5" font-size="12">只提议，确认后写入</text>
+<rect x="230" y="410" width="540" height="150" rx="7" fill="#ffffff" stroke="#d79b00"/>
+<text x="500.0" y="434" font-size="14" font-weight="bold">生成 Agent</text>
+<text x="500.0" y="452" font-size="12">omitless-agent · LangGraph</text>
+<rect x="245" y="465" width="120" height="75" rx="7" fill="#ffe6cc" stroke="#d79b00"/>
+<text x="305.0" y="498.5" font-size="14" font-weight="bold">天气查询</text>
+<text x="305.0" y="518.5" font-size="12">失败时降级</text>
+<rect x="375" y="465" width="120" height="75" rx="7" fill="#ffe6cc" stroke="#d79b00"/>
+<text x="435.0" y="498.5" font-size="14" font-weight="bold">规则选择</text>
+<text x="435.0" y="518.5" font-size="12">按条件过滤</text>
+<rect x="505" y="465" width="120" height="75" rx="7" fill="#ffe6cc" stroke="#d79b00"/>
+<text x="565.0" y="498.5" font-size="14" font-weight="bold">生成清单</text>
+<text x="565.0" y="518.5" font-size="12">最多修复一次</text>
+<rect x="635" y="465" width="120" height="75" rx="7" fill="#ffe6cc" stroke="#d79b00"/>
+<text x="695.0" y="498.5" font-size="14" font-weight="bold">核对与硬规则</text>
+<text x="695.0" y="518.5" font-size="12">引用、数字核对</text>
+<path d="M20,202 A60.0,12 0 0 1 140,202 V268 A60.0,12 0 0 1 20,268 Z" fill="#f5f5f5" stroke="#666666"/><path d="M20,202 A60.0,12 0 0 0 140,202" fill="none" stroke="#666666"/>
+<text x="80.0" y="239.0" font-size="14" font-weight="bold">PostgreSQL</text>
+<text x="80.0" y="259.0" font-size="12">用户、计划</text>
+<path d="M20,452 A60.0,12 0 0 1 140,452 V518 A60.0,12 0 0 1 20,518 Z" fill="#f5f5f5" stroke="#666666"/><path d="M20,452 A60.0,12 0 0 0 140,452" fill="none" stroke="#666666"/>
+<text x="80.0" y="489.0" font-size="14" font-weight="bold">Qdrant</text>
+<text x="80.0" y="509.0" font-size="12">官方规则原文</text>
+<rect x="890" y="200" width="170" height="70" rx="7" fill="#f5f5f5" stroke="#666666"/>
+<text x="975.0" y="231.0" font-size="14" font-weight="bold">大模型</text>
+<text x="975.0" y="251.0" font-size="12">OpenAI 兼容接口</text>
+<rect x="890" y="490" width="170" height="70" rx="7" fill="#f5f5f5" stroke="#666666"/>
+<text x="975.0" y="521.0" font-size="14" font-weight="bold">和风天气</text>
+<text x="975.0" y="541.0" font-size="12">天气预报 API</text>
+<polyline points="500,90 500,160" fill="none" stroke="#555555" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="462.0" y="116" width="76" height="18" fill="#ffffff"/><text x="500" y="129" font-size="12">HTTP / SSE</text>
+<polyline points="500,310 500,410" fill="none" stroke="#555555" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="452.0" y="351" width="96" height="18" fill="#ffffff"/><text x="500" y="364" font-size="12">内部令牌 / SSE</text>
+<polyline points="230,235 140,235" fill="none" stroke="#555555" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="170.0" y="226" width="30" height="18" fill="#ffffff"/><text x="185" y="239" font-size="12">读写</text>
+<polyline points="230,485 140,485" fill="none" stroke="#555555" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="164.0" y="476" width="42" height="18" fill="#ffffff"/><text x="185" y="489" font-size="12">查规则</text>
+<polyline points="770,235 890,235" fill="none" stroke="#555555" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="801.0" y="226" width="54" height="18" fill="#ffffff"/><text x="828" y="239" font-size="12">工具调用</text>
+<polyline points="770,440 975,440 975,270" fill="none" stroke="#555555" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="843.0" y="431" width="54" height="18" fill="#ffffff"/><text x="870" y="444" font-size="12">生成清单</text>
+<polyline points="770,525 890,525" fill="none" stroke="#555555" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="807.0" y="516" width="42" height="18" fill="#ffffff"/><text x="828" y="529" font-size="12">查天气</text>
+</svg>

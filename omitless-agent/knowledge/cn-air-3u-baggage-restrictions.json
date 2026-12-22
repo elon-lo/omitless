@@ -1,0 +1,40 @@
+{
+  "id": "cn-air-3u-baggage-restrictions",
+  "title": "四川航空航空行李运输限制规定",
+  "kind": "official_rule",
+  "authority": "四川航空",
+  "transportation": "AIR",
+  "carrier_code": "3U",
+  "source_url": "https://www.sichuanair.com/baggage-service/baggage-restrictions.html",
+  "archive_url": null,
+  "source_check": "manual",
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "94e1847361bf46291a8245d1beac23101b3df8dfa01136ce72eea8f929644006",
+  "entries": [
+    {
+      "id": "battery-limits",
+      "section": "危险品运输要求（含锂电池）",
+      "article": "三、限制规定 注1–3",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "注1：无论是否由锂电池驱动，每人最多可携带15台便携式电子设备及20块备用电池。额定能量超过100Wh但不超过160Wh的备用电池携带不超过2块。注2：充电宝及其他备用电池不得在机上为其他设备充电或供电，也不能进行充电。注3：充电宝及其他备用电池不得放置在头顶行李架内。可放在座椅前方的口袋内，或放入座椅下方的手提行李内。"
+    },
+    {
+      "id": "power-bank",
+      "section": "危险品运输要求（含锂电池）",
+      "article": "三、限制规定 序号1 充电宝",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "1.充电宝是指主要功能用于给手机等便携式电子设备提供外部电源的小型锂电池移动电源，限个人自用携带。2.不能置于托运行李中，需作为随身携带。3.每人最多携带2个充电宝。4.充电宝的额定能量不应超过100Wh。携带额定能量超过100Wh但不超过160Wh的充电宝需经过川航批准。5.充电宝必须单个做好保护以防在未使用时短路（放入原零售包装或以其他方式将电极绝缘，如在暴露的电极上贴胶带，或将每个充电宝放入单独的塑料袋或保护盒当中）。6.不能携带未标明额定能量同时也不能通过标识的参数计算得出额定能量的充电宝和已被召回型号或批次的充电宝。7.对于有启动开关的充电宝，在飞行过程中需始终关闭。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "cn-air-hu-baggage-restrictions",
+  "title": "海南航空行李运输限制",
+  "kind": "official_rule",
+  "authority": "海南航空",
+  "transportation": "AIR",
+  "carrier_code": "HU",
+  "source_url": "https://www.hnair.com/lvxingxinxi/xlxx/xlysxz/",
+  "archive_url": null,
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "968ec27619d51dd2e08737211813469c7568e042a5bbab2b3efec4f234a54534",
+  "entries": [
+    {
+      "id": "no-checked-battery",
+      "section": "限制运输的物品",
+      "article": "第4项",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "4、便携式电子设备的备用电池（包含锂电池、镍氢电池及各类型干电池）、充电宝及移动电源制品只允许作为手提行李携带，禁止放入托运行李。"
+    },
+    {
+      "id": "power-bank",
+      "section": "充电宝运输服务",
+      "article": "一至八",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "一、充电宝必须是旅客个人自用携带。\n二、充电宝只能在手提行李中携带或随身携带，严禁在托运行李中携带。\n三、每人最多可携带2块充电宝。充电宝额定能量不超过100Wh，无需航空公司批准；额定能量超过100Wh但不超过160Wh，经航空公司批准后方可携带。\n四、严禁携带额定能量超过160Wh的充电宝；严禁携带未标明额定能量同时也未能通过标注的其他参数计算得出额定能量的充电宝。\n五、充电宝必须单个做好防短路保护（放入原零售包装或以其他方式将电极绝缘，如，用胶带缠住暴露的电极或将每个电池分别单独放入塑料袋或保护盒中）。\n六、必须是符合联合国《试验与标准手册》第Ⅲ部分38.3节要求的型号。\n七、禁止携带没有3C标志、3C标志不清晰、已被召回型号或批次的充电宝乘坐境内航班”（召回信息可通过“国家市场监督管理总局缺陷产品召回技术中心”官方网站“消费品召回”栏目查询）。\n八、严禁在客舱内为其充电或使用其为其他设备充电或供电,必须全程处于关闭状态。"
+    }
+  ]
+}

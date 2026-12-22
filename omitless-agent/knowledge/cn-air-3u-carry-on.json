@@ -1,0 +1,29 @@
+{
+  "id": "cn-air-3u-carry-on",
+  "title": "四川航空随身携带行李",
+  "kind": "official_rule",
+  "authority": "四川航空",
+  "transportation": "AIR",
+  "carrier_code": "3U",
+  "source_url": "https://www.sichuanair.com/baggage-service/carry-on-baggage.html",
+  "archive_url": null,
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "a2e709f290204b23f73895394a83a89b918b94d1aecd4f7088a4f7e04ef4f492",
+  "entries": [
+    {
+      "id": "allowance",
+      "section": "随身携带行李",
+      "article": "携带限额",
+      "page": null,
+      "topics": [
+        "BAGGAGE"
+      ],
+      "text": "一、每件手提行李的三边尺寸分别不超过20×40×55厘米，且重量不超过8公斤。\n二、公务舱旅客：国内及国际/地区航班每人（不占座婴儿旅客除外）可以携带两件手提行李；\n三、经济舱旅客：国内及国际/地区航班每人（不占座婴儿旅客除外）只能携带一件手提行李；"
+    }
+  ]
+}

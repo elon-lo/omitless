@@ -1,0 +1,19 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: ${POSTGRES_URL:jdbc:postgresql://localhost:5432/omitless?stringtype=unspecified}
+    username: ${POSTGRES_USER:omitless}
+    password: ${POSTGRES_PASSWORD:}
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: false
+
+omitless:
+  jwt:
+    secure: ${OMITLESS_JWT_SECURE:false}
+  agent:
+    service-token: ${OMITLESS_INTERNAL_SERVICE_TOKEN}

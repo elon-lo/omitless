@@ -1,0 +1,99 @@
+{
+  "id": "cn-rail-child-tickets",
+  "title": "儿童票热点问题解答",
+  "kind": "official_rule",
+  "authority": "中国政府网、中国铁路",
+  "transportation": "TRAIN",
+  "carrier_code": "",
+  "source_url": "https://app.www.gov.cn/govdata/gov/202303/01/497378/article.html",
+  "archive_url": null,
+  "document_version": "2023-03-01 中国铁路微信",
+  "effective_from": "2023-03-01",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "10e1fcaccce36fb7e95d24efe78f263c8e3bd92a676d910e86193037ba44730b",
+  "entries": [
+    {
+      "id": "ticket-age",
+      "section": "儿童票热点问题解答",
+      "article": "哪些儿童旅客需要购买车票",
+      "page": null,
+      "topics": [
+        "CHILD"
+      ],
+      "text": "随同成年人旅客乘车的儿童，年满6周岁且未满14周岁的，应当购买儿童优惠票；年满14周岁的儿童，应当购买全价票。"
+    },
+    {
+      "id": "id-purchase",
+      "section": "儿童票热点问题解答",
+      "article": "购买儿童优惠票需要身份证吗",
+      "page": null,
+      "topics": [
+        "CHILD"
+      ],
+      "text": "儿童优惠票须用儿童本人有效身份证件购买，不能再使用大人身份信息附加。"
+    },
+    {
+      "id": "id-carry",
+      "section": "儿童票热点问题解答",
+      "article": "购买儿童优惠票需要身份证吗（划重点）",
+      "page": null,
+      "topics": [
+        "CHILD"
+      ],
+      "text": "持儿童优惠票的儿童和免费乘车儿童必须携带本人有效身份证件。"
+    },
+    {
+      "id": "id-types",
+      "section": "儿童票热点问题解答",
+      "article": "儿童有效身份证件包括哪些",
+      "page": null,
+      "topics": [
+        "CHILD"
+      ],
+      "text": "中华人民共和国居民身份证（含中华人民共和国临时居民身份证），居民户口簿，中华人民共和国护照，中华人民共和国出入境通行证，中华人民共和国旅行证，新生儿出生医学证明，公安机关出具的临时乘车身份证明；中华人民共和国港澳居民居住证，中华人民共和国台湾居民居住证，港澳居民来往内地通行证，往来港澳通行证，大陆居民往来台湾通行证，台湾居民往来大陆通行证；外国人永久居留身份证，外国人护照，外国人出入境证等。"
+    },
+    {
+      "id": "accompany",
+      "section": "儿童票热点问题解答",
+      "article": "未满14周岁的儿童能单独乘火车出行吗",
+      "page": null,
+      "topics": [
+        "CHILD"
+      ],
+      "text": "除需要乘坐旅客列车通勤上学的学生和铁路运输企业同意在旅途中监护的儿童外，未满14周岁的儿童应当随同成年人旅客旅行。"
+    },
+    {
+      "id": "free-ride",
+      "section": "儿童票热点问题解答",
+      "article": "一位成年旅客可以带几个免费乘车儿童",
+      "page": null,
+      "topics": [
+        "CHILD"
+      ],
+      "text": "每一名持票成年人旅客可免费携带一名未满6周岁且不单独占用席位的儿童乘车，超过一名时，超过人数应购买儿童优惠票。"
+    },
+    {
+      "id": "free-ride-declare",
+      "section": "儿童票热点问题解答",
+      "article": "旅客携带免费乘车儿童时需要注意什么",
+      "page": null,
+      "topics": [
+        "CHILD"
+      ],
+      "text": "旅客携带免费乘车儿童时，应当在购票时向铁路运输企业提前申明，购票申明时使用的免费乘车儿童有效身份证件为其乘车凭证。"
+    },
+    {
+      "id": "forgot-id",
+      "section": "儿童票热点问题解答",
+      "article": "乘车时如果忘记携带儿童有效身份证件怎么办",
+      "page": null,
+      "topics": [
+        "CHILD"
+      ],
+      "text": "忘记携带儿童有效证件或者儿童有效身份证件丢失的，需要在车站公安制证口或自助售取票机办理临时身份证明。已办理中国居民身份证的未成年人也可以通过铁路12306App办理电子临时乘车身份证明。"
+    }
+  ]
+}

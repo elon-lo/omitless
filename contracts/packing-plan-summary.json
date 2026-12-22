@@ -1,0 +1,13 @@
+{
+  "id": "42",
+  "departureCityName": "北京",
+  "destinationCityName": "三亚",
+  "startDate": "2026-09-13",
+  "travelDays": 3,
+  "transportation": "AIR",
+  "airline": "CA",
+  "createdAt": "2026-09-13T00:00:00Z",
+  "totalCount": 12,
+  "packedCount": 5,
+  "skippedCount": 2
+}

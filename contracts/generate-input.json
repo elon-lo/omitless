@@ -1,0 +1,18 @@
+{
+  "departureCity": { "code": "110000", "name": "北京", "locationId": "101010100" },
+  "destinationCity": { "code": "460200", "name": "三亚", "locationId": "101310201" },
+  "tripPurpose": "TOURISM",
+  "adultCount": 2,
+  "childCount": 1,
+  "infantCount": 1,
+  "elderlyCount": 0,
+  "startDate": "2026-10-01",
+  "travelDays": 5,
+  "transportation": "AIR",
+  "airline": "CA",
+  "baggageMode": "CHECKED",
+  "accommodation": "HOTEL",
+  "activityTags": ["BEACH"],
+  "specialNeeds": [],
+  "note": "需要参加一次正式晚宴"
+}

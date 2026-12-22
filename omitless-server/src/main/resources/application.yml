@@ -1,0 +1,91 @@
+spring:
+  profiles:
+    active: dev
+  application:
+    name: omitless
+  jackson:
+    time-zone: Asia/Shanghai
+    default-property-inclusion: non_null
+
+logging:
+  level:
+    com.yu.omitless: INFO
+  pattern:
+    # 与 Agent 统一前四列: 东八区时间、级别、服务名、requestId (RequestIdFilter 放进 MDC, 没有时写 -)
+    console: "%d{yyyy-MM-dd'T'HH:mm:ss.SSSXXX,Asia/Shanghai} %clr(%5p) [${spring.application.name}] [%X{requestId:--}] [%t] %logger{39} : %m%n%wEx"
+
+server:
+  port: ${OMITLESS_API_PORT:8080}
+  forward-headers-strategy: native
+  # 城市列表约 400 KB JSON；默认的压缩类型含 application/json，不含 text/event-stream，SSE 不受影响
+  compression:
+    enabled: true
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+omitless:
+  jwt:
+    # 留空时首次启动生成随机密钥写入 secret-file, 之后每次读取; 配置了就用配置值
+    secret: ${OMITLESS_JWT_SECRET:}
+    secret-file: ${OMITLESS_JWT_SECRET_FILE:.local/jwt-secret}
+    expire-millis: ${OMITLESS_JWT_EXPIRE_MILLIS:86400000}
+    issuer: ${OMITLESS_JWT_ISSUER:omitless}
+    secure: ${OMITLESS_JWT_SECURE:true}
+    cookie-name: ${OMITLESS_JWT_COOKIE_NAME:OMITLESS_JWT}
+  agent:
+    base-url: ${OMITLESS_AGENT_BASE_URL:http://localhost:8000}
+    service-token: ${OMITLESS_INTERNAL_SERVICE_TOKEN}
+    connect-timeout-seconds: ${OMITLESS_AGENT_CONNECT_TIMEOUT_SECONDS:5}
+    read-timeout-seconds: ${OMITLESS_AGENT_READ_TIMEOUT_SECONDS:120}
+  generation:
+    global-daily-limit: ${OMITLESS_GLOBAL_DAILY_GENERATION_LIMIT:100}
+    user-daily-limit: ${OMITLESS_USER_DAILY_GENERATION_LIMIT:10}
+    global-concurrency: ${OMITLESS_GENERATION_CONCURRENCY:2}
+    # 超时预算说明见 GenerationProperties.sseTimeoutSeconds
+    sse-timeout-seconds: ${OMITLESS_SSE_TIMEOUT_SECONDS:270}
+  assistant:
+    # 关闭时整组模型 Bean 不创建, 助手接口返回未启用, 其余功能不受影响; 启用时 api-key 必填, 缺失则启动失败
+    enabled: ${OMITLESS_ASSISTANT_ENABLED:true}
+    # 与 Python Agent 共用模型变量名, 任意 OpenAI 兼容接口
+    api-key: ${OMITLESS_LLM_API_KEY:}
+    base-url: ${OMITLESS_LLM_BASE_URL:https://api.deepseek.com}
+    model: ${OMITLESS_LLM_MODEL:deepseek-flash}
+    # 厂商专有参数 (JSON 对象), 留空时关闭 DeepSeek 思考, 见 AssistantProperties.extraBody
+    extra-body: ${OMITLESS_LLM_EXTRA_BODY:}
+    # 单次请求超时; 一轮最多 max-tool-rounds + 1 次请求, 最坏约 120 秒, 须小于 web 容器 nginx 的 135 秒读超时, 见 AssistantProperties
+    timeout-seconds: ${OMITLESS_ASSISTANT_TIMEOUT_SECONDS:30}
+    max-tool-rounds: ${OMITLESS_ASSISTANT_MAX_TOOL_ROUNDS:3}
+    max-proposals: ${OMITLESS_ASSISTANT_MAX_PROPOSALS:20}
+    user-daily-limit: ${OMITLESS_ASSISTANT_USER_DAILY_LIMIT:30}
+    global-daily-limit: ${OMITLESS_ASSISTANT_GLOBAL_DAILY_LIMIT:300}
+    memory-messages: ${OMITLESS_ASSISTANT_MEMORY_MESSAGES:40}
+    memory-expire-minutes: ${OMITLESS_ASSISTANT_MEMORY_EXPIRE_MINUTES:30}
+  auth:
+    login-failure-limit: ${OMITLESS_LOGIN_FAILURE_LIMIT:5}
+    login-window-minutes: ${OMITLESS_LOGIN_WINDOW_MINUTES:10}
+    register-limit: ${OMITLESS_REGISTER_LIMIT:5}
+    register-window-minutes: ${OMITLESS_REGISTER_WINDOW_MINUTES:1440}

@@ -1,0 +1,92 @@
+{
+  "id": "cn-air-caac-prohibited-items",
+  "title": "民航旅客禁止随身携带和托运物品目录",
+  "kind": "official_rule",
+  "authority": "中国民用航空局",
+  "transportation": "AIR",
+  "carrier_code": "",
+  "source_url": "https://www.caac.gov.cn/XXGK/XXGK/TZTG/201612/P020161213519956918052.pdf",
+  "archive_url": null,
+  "document_version": "民航公告〔2016〕6号",
+  "effective_from": "2017-01-01",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "7d817dda5ba7f0b6a8993957679a9b56e35e6980840ca625fecf07a4b36569df",
+  "entries": [
+    {
+      "id": "controlled-knives",
+      "section": "三、管制器具",
+      "article": "（一）管制刀具",
+      "page": "2",
+      "topics": [
+        "SHARP"
+      ],
+      "text": "（一）管制刀具，如匕首（带有刀柄、刀格和血槽，刀尖角度小于60度的单刃、双刃或多刃尖刀）、三棱刮刀（具有三个刀刃的机械加工用刀具）、带有自锁装置的弹簧刀或跳刀（刀身展开或弹出后，可被刀柄内的弹簧或卡锁固定自锁的折叠刀具）、其他相类似的单刃双刃三棱尖刀（刀尖角度小于60度刀身长度超过150毫米的各类单刃、双刃、多刃刀具）以及其他刀尖角度大于60度刀身长度超过220毫米的各类单刃、双刃、多刃刀具；"
+    },
+    {
+      "id": "compressed-gas",
+      "section": "四、危险物品",
+      "article": "（一）压缩气体和液化气体",
+      "page": "2",
+      "topics": [
+        "FIRE",
+        "CAMPING"
+      ],
+      "text": "（一）压缩气体和液化气体，如氢气、甲烷、乙烷、丁烷、天然气、乙烯、丙烯、乙炔（溶于介质的）、一氧化碳、液化石油气、氟利昂、氧气、二氧化碳、水煤气、打火机燃料及打火机用液化气体；"
+    },
+    {
+      "id": "flammable-liquids",
+      "section": "四、危险物品",
+      "article": "（四）易燃液体",
+      "page": "2",
+      "topics": [
+        "FIRE",
+        "CAMPING"
+      ],
+      "text": "（四）易燃液体，如汽油、煤油、柴油、苯、乙醇（酒精）、丙酮、乙醚、油漆、稀料、松香油及含易燃溶剂制品；"
+    },
+    {
+      "id": "flammable-solids",
+      "section": "四、危险物品",
+      "article": "（五）易燃固体",
+      "page": "2",
+      "topics": [
+        "FIRE",
+        "CAMPING"
+      ],
+      "text": "（五）易燃固体，如红磷、闪光粉、固体酒精、赛璐珞、发泡剂；"
+    },
+    {
+      "id": "fire",
+      "section": "五、其他物品",
+      "article": "（二）火种",
+      "page": "3",
+      "topics": [
+        "FIRE"
+      ],
+      "text": "（二）火种（包括各类点火装置），如打火机、火柴、点烟器、镁棒（打火石）；"
+    },
+    {
+      "id": "battery-over-160",
+      "section": "五、其他物品",
+      "article": "（三）",
+      "page": "3",
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "（三）额定能量超过160Wh的充电宝、锂电池（电动轮椅使用的锂电池另有规定）；"
+    },
+    {
+      "id": "alcohol-over-70",
+      "section": "五、其他物品",
+      "article": "（四）",
+      "page": "3",
+      "topics": [
+        "ALCOHOL"
+      ],
+      "text": "（四）酒精体积百分含量大于70%的酒精饮料；"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "cn-air-9c-dangerous-goods",
+  "title": "春秋航空旅客行李中允许携带危险物品的规定",
+  "kind": "official_rule",
+  "authority": "春秋航空",
+  "transportation": "AIR",
+  "carrier_code": "9C",
+  "source_url": "https://flights.ch.com/dangerous-goods-provisions",
+  "archive_url": null,
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "f2774d81f51c39f3449d5db01ba619d0684085435586649de66ecef683414333",
+  "entries": [
+    {
+      "id": "lithium-devices",
+      "section": "允许携带的危险物品",
+      "article": "10、含锂电池的电子设备",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "经航空公司批准，可以携带超过100wh但不超过160wh锂电池的电子设备登机。每位旅客携带此类备用锂电池不能超过两个，且不能托运。如需携带锂电池驱动的电动轮椅，请在值机时询问本公司工作人员。"
+    }
+  ]
+}

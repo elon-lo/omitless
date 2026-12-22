@@ -1,0 +1,29 @@
+{
+  "id": "cn-air-hu-carry-on",
+  "title": "海南航空手提行李",
+  "kind": "official_rule",
+  "authority": "海南航空",
+  "transportation": "AIR",
+  "carrier_code": "HU",
+  "source_url": "https://www.hnair.com/lvxingxinxi/xlxx/stxl/",
+  "archive_url": null,
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "92b4d1d52b5f0ca9c4b5c54f8163aeaa977111e77dbf082b49ebbff3e002aa8e",
+  "entries": [
+    {
+      "id": "domestic-allowance",
+      "section": "手提行李",
+      "article": "手提行李限额（国内航班）",
+      "page": null,
+      "topics": [
+        "BAGGAGE"
+      ],
+      "text": "手提行李限额\n航班类型\n舱位等级\n数量限制\n重量限制（单件）\n尺寸限制（单件）\n国内航班\n公务舱\n2件\n7千克（15磅）\n长、宽、高分别不超过55厘米（22英寸）×40厘米（16英寸）×20厘米（8英寸）\n经济舱\n1件"
+    }
+  ]
+}

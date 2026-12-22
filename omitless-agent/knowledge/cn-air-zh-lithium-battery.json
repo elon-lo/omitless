@@ -1,0 +1,49 @@
+{
+  "id": "cn-air-zh-lithium-battery",
+  "title": "深圳航空旅客携带锂电池须知",
+  "kind": "official_rule",
+  "authority": "深圳航空",
+  "transportation": "AIR",
+  "carrier_code": "ZH",
+  "source_url": "https://res.shenzhenair.com/images/paySuccessOrIndexPic/1751504341394.pdf",
+  "archive_url": null,
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "e6e38fad405b8638e54def852fdc27cc9c0df83d6ffda3a5cae4f0f89ec17556",
+  "entries": [
+    {
+      "id": "spare-battery",
+      "section": "二、备用电池及充电宝",
+      "article": "（一）备用电池",
+      "page": "1",
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "（一）备用电池：包括锂电池、密封型湿电池、镍氢电池、干电池等各类电池。备用电池应与其供电的电子设备相匹配。须满足以下要求：1.备用电池只允许放入手提行李中；2.备用电池每人携带数量不得超过20块；3.备用锂金属电池，锂金属含量≤2g；4.备用的锂离子电池，额定能量≤100Wh。5.备用锂电池应单独保护，防止短路（例如装在塑料袋、原装零售包装、保护盒内，或将暴露的电极用胶布粘住）。"
+    },
+    {
+      "id": "spare-battery-over-limit",
+      "section": "二、备用电池及充电宝",
+      "article": "（二）超出限制时允许运输的电池",
+      "page": "2",
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "（二）如果超出以上限制，下列电池允许运输：1.锂金属电池（2g＜锂金属含量≤8g）①放在手提行李中，每人携带不超过2块；②需在值机柜台申报，经检查、批准后方能运输；③仅限便携式医疗电子设备。2.锂离子电池（100Wh＜额定能量≤160Wh）①放在手提行李中，每人携带不超过2块；②需在值机柜台申报，经检查、批准后方能运输。"
+    },
+    {
+      "id": "power-bank",
+      "section": "二、备用电池及充电宝",
+      "article": "（三）充电宝",
+      "page": "2",
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "（三）充电宝1.禁止携带没有3C标识、3C标识不清晰、已被召回型号或批次的充电宝乘坐中国境内航班。2.充电宝必须是旅客个人自用携带，只能在手提行李中携带，严禁托运。3.单个充电宝最大额定能量不得超过160Wh。充电宝额定能量小于或等于100Wh,不需要批准，可正常携带；充电宝额定能量超过100Wh但小于或等于160Wh时，需在值机柜台申报，经检查、批准后方可携带。4.不论额定能量大小，每位旅客最多可携带两个充电宝。"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cn-air-zh-carry-on",
+  "title": "深圳航空随身行李",
+  "kind": "official_rule",
+  "authority": "深圳航空",
+  "transportation": "AIR",
+  "carrier_code": "ZH",
+  "source_url": "https://www.shenzhenair.com/szair_B2C/staticPage.action?htmlName=ssxl",
+  "archive_url": null,
+  "source_check": "manual",
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "a6f81d9cecc277cac61235722554821f87f8d990fc3607950bda532c3942b126",
+  "entries": [
+    {
+      "id": "allowance",
+      "section": "随身行李",
+      "article": "随身行李标准",
+      "page": null,
+      "topics": [
+        "BAGGAGE"
+      ],
+      "text": "随身行李标准\n舱位级别\n数量限制\n单件重量限制\n尺寸限制\n头等舱\n公务舱\n2件\n8kg\n每件随身携带行李长、宽、高分别不得超过55厘米（22英寸）、40厘米（16英寸）、20厘米（8英寸）\n舒适经济舱\n经济舱\n1件\n5kg\n除上述随身行李外，您还可以免费携带一件可以放置在座椅下方的随身物品，如：手提包、公文包、手提电脑包、相机包，或其他类似尺寸或更小的物品（建议尺寸不超过12cm×35cm×40）。"
+    },
+    {
+      "id": "infant",
+      "section": "随身行李",
+      "article": "婴儿同行",
+      "page": null,
+      "topics": [
+        "BAGGAGE",
+        "INFANT_FOOD"
+      ],
+      "text": "如果有婴儿旅客与您同行，您还可以携带航班上所需的婴儿食品、婴儿使用的纸尿裤；一辆可在客舱行李架或前排座椅下方妥善安放且折叠后长、宽、高不超过55厘米、40厘米、20厘米的便携式可折叠婴儿车。如果婴儿车超过上述尺寸，或不能在规定区域妥善安放的，应办理托运。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "request": {
+    "trip": {
+      "departureCity": $departure_city,
+      "destinationCity": $destination_city,
+      "startDate": $start_date,
+      "travelDays": $travel_days,
+      "transportation": $transportation,
+      "airline": $airline,
+      "baggageMode": $baggage_mode,
+      "tripPurpose": $trip_purpose,
+      "accommodation": $accommodation
+    },
+    "travelers": {
+      "adultCount": $adult_count,
+      "childCount": $child_count,
+      "infantCount": $infant_count,
+      "elderlyCount": $elderly_count
+    },
+    "activityTags": $activity_tags,
+    "specialNeeds": $special_needs,
+    "note": $note
+  },
+  "weather": $weather,
+  "knowledge": $knowledge,
+  "repair": $repair
+}

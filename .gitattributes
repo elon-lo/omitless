@@ -1,0 +1,22 @@
+# Normalize all text files to LF in the repository.
+# Working tree also uses LF (consistent across platforms).
+* text=auto eol=lf
+
+# Ensure source files always use LF.
+*.md   text eol=lf
+*.java text eol=lf
+*.xml  text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.txt  text eol=lf
+*.properties text eol=lf
+
+# Binary files — never touch line endings.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.pdf  binary
+*.jar  binary
+*.class binary

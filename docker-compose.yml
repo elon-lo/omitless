@@ -1,0 +1,157 @@
+# Omitless 一键启动：PostgreSQL、Qdrant、Python Agent、Java 服务与 Web
+# 必填的只有大模型（默认 DeepSeek，可换任意 OpenAI 兼容接口）与和风天气凭据；JWT 密钥未设置时由 Java 首次启动随机生成
+# 数据库密码与内部服务令牌带公开的默认值，两者只在本机端口和编排内部网络使用，服务器上仍建议在 .env 中改掉
+# 服务器部署用同一份编排，差异写在 .env 中（prod 配置、密钥、Web 端口），步骤见 docs/deployment.md
+# 本机开发只需要依赖时执行 docker compose up -d postgres qdrant
+name: omitless
+
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "20m"
+    max-file: "5"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-omitless}
+      POSTGRES_USER: ${POSTGRES_USER:-omitless}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-omitless_local_password}
+      TZ: Asia/Shanghai
+    # 只绑定本机，供本机开发的 Java 进程连接
+    ports:
+      - "127.0.0.1:${POSTGRES_PUBLISHED_PORT:-5432}:5432"
+    volumes:
+      - omitless-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    logging: *default-logging
+
+  qdrant:
+    image: qdrant/qdrant:v1.19.2
+    restart: unless-stopped
+    # 只绑定本机，供本机开发的 Agent 进程连接
+    ports:
+      - "127.0.0.1:${QDRANT_PUBLISHED_PORT:-6333}:6333"
+    volumes:
+      - omitless-qdrant-storage:/qdrant/storage
+    healthcheck:
+      # 镜像里没有 curl 和 wget，用 bash 探测端口
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    logging: *default-logging
+
+  omitless-agent:
+    build:
+      context: ./omitless-agent
+      args:
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-https://pypi.org/simple}
+    restart: unless-stopped
+    depends_on:
+      qdrant:
+        condition: service_healthy
+    environment:
+      OMITLESS_INTERNAL_SERVICE_TOKEN: ${OMITLESS_INTERNAL_SERVICE_TOKEN:-omitless-local-internal-token}
+      OMITLESS_LLM_API_KEY: ${OMITLESS_LLM_API_KEY:?在 .env 中设置 OMITLESS_LLM_API_KEY}
+      OMITLESS_LLM_BASE_URL: ${OMITLESS_LLM_BASE_URL:-https://api.deepseek.com}
+      OMITLESS_LLM_MODEL: ${OMITLESS_LLM_MODEL:-deepseek-flash}
+      # 留空时关闭 DeepSeek 思考，换厂商时在 .env 中按其文档填写，见 docs/deployment.md 的“思考开关”
+      OMITLESS_LLM_EXTRA_BODY: ${OMITLESS_LLM_EXTRA_BODY:-}
+      OMITLESS_LLM_MAX_TOKENS: ${OMITLESS_LLM_MAX_TOKENS:-8192}
+      OMITLESS_LLM_TIMEOUT: ${OMITLESS_LLM_TIMEOUT:-50}
+      # 可选的 LangSmith 追踪，开启后提示词（含出行备注）会上传到 LangSmith
+      LANGSMITH_TRACING: ${LANGSMITH_TRACING:-false}
+      LANGSMITH_API_KEY: ${LANGSMITH_API_KEY:-}
+      OMITLESS_QWEATHER_API_HOST: ${OMITLESS_QWEATHER_API_HOST:?在 .env 中设置和风天气控制台分配的 OMITLESS_QWEATHER_API_HOST}
+      # JWT 三项配齐时优先使用，否则用 API KEY；两种都没配齐时 Agent 拒绝启动
+      OMITLESS_QWEATHER_PROJECT_ID: ${OMITLESS_QWEATHER_PROJECT_ID:-}
+      OMITLESS_QWEATHER_KEY_ID: ${OMITLESS_QWEATHER_KEY_ID:-}
+      OMITLESS_QWEATHER_PRIVATE_KEY: ${OMITLESS_QWEATHER_PRIVATE_KEY:-}
+      # 相对路径按容器内 /workspace 解析，私钥放在宿主机 ./certs 下即可
+      OMITLESS_QWEATHER_PRIVATE_KEY_FILE: ${OMITLESS_QWEATHER_PRIVATE_KEY_FILE:-certs/omitless-qweather.key}
+      OMITLESS_QWEATHER_API_KEY: ${OMITLESS_QWEATHER_API_KEY:-}
+      OMITLESS_QWEATHER_REQUEST_TIMEOUT_SECONDS: ${OMITLESS_QWEATHER_REQUEST_TIMEOUT_SECONDS:-4}
+      QDRANT_URL: http://qdrant:6333
+    volumes:
+      - ./certs:/workspace/certs:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    logging: *default-logging
+
+  omitless:
+    build:
+      context: ./omitless-server
+      args:
+        MAVEN_MIRROR: ${MAVEN_MIRROR:-https://repo.maven.apache.org/maven2}
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      omitless-agent:
+        condition: service_healthy
+    environment:
+      # 服务器设为 prod：认证 Cookie 强制带 Secure，须经 HTTPS 访问
+      SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-dev}
+      POSTGRES_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB:-omitless}?stringtype=unspecified
+      POSTGRES_USER: ${POSTGRES_USER:-omitless}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-omitless_local_password}
+      # 不传 OMITLESS_JWT_SECURE：环境变量优先于 prod 配置里的 secure: true，dev 配置默认就是 false
+      # JWT 密钥没有公开默认值：.env 留空时 Java 首次启动生成随机密钥，保存在 omitless-server-data 卷中
+      OMITLESS_JWT_SECRET: ${OMITLESS_JWT_SECRET:-}
+      OMITLESS_JWT_SECRET_FILE: /app/data/jwt-secret
+      OMITLESS_INTERNAL_SERVICE_TOKEN: ${OMITLESS_INTERNAL_SERVICE_TOKEN:-omitless-local-internal-token}
+      OMITLESS_AGENT_BASE_URL: http://omitless-agent:8000
+      OMITLESS_GLOBAL_DAILY_GENERATION_LIMIT: ${OMITLESS_GLOBAL_DAILY_GENERATION_LIMIT:-100}
+      OMITLESS_USER_DAILY_GENERATION_LIMIT: ${OMITLESS_USER_DAILY_GENERATION_LIMIT:-10}
+      OMITLESS_GENERATION_CONCURRENCY: ${OMITLESS_GENERATION_CONCURRENCY:-2}
+      OMITLESS_SSE_TIMEOUT_SECONDS: ${OMITLESS_SSE_TIMEOUT_SECONDS:-270}
+      # 计划页清单助手，关闭时其余功能不受影响；启用时与 Agent 共用模型配置，Key 为空则 Java 拒绝启动
+      OMITLESS_ASSISTANT_ENABLED: ${OMITLESS_ASSISTANT_ENABLED:-true}
+      OMITLESS_LLM_API_KEY: ${OMITLESS_LLM_API_KEY:-}
+      OMITLESS_LLM_BASE_URL: ${OMITLESS_LLM_BASE_URL:-https://api.deepseek.com}
+      OMITLESS_LLM_MODEL: ${OMITLESS_LLM_MODEL:-deepseek-flash}
+      OMITLESS_LLM_EXTRA_BODY: ${OMITLESS_LLM_EXTRA_BODY:-}
+      OMITLESS_ASSISTANT_TIMEOUT_SECONDS: ${OMITLESS_ASSISTANT_TIMEOUT_SECONDS:-30}
+      OMITLESS_ASSISTANT_USER_DAILY_LIMIT: ${OMITLESS_ASSISTANT_USER_DAILY_LIMIT:-30}
+      OMITLESS_ASSISTANT_GLOBAL_DAILY_LIMIT: ${OMITLESS_ASSISTANT_GLOBAL_DAILY_LIMIT:-300}
+      OMITLESS_LOGIN_FAILURE_LIMIT: ${OMITLESS_LOGIN_FAILURE_LIMIT:-5}
+      OMITLESS_LOGIN_WINDOW_MINUTES: ${OMITLESS_LOGIN_WINDOW_MINUTES:-10}
+      OMITLESS_REGISTER_LIMIT: ${OMITLESS_REGISTER_LIMIT:-5}
+      OMITLESS_REGISTER_WINDOW_MINUTES: ${OMITLESS_REGISTER_WINDOW_MINUTES:-1440}
+    volumes:
+      - omitless-server-data:/app/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget --no-verbose --tries=1 --spider http://localhost:8080/actuator/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+    logging: *default-logging
+
+  omitless-web:
+    build:
+      context: ./omitless-web
+      args:
+        NPM_REGISTRY: ${NPM_REGISTRY:-https://registry.npmjs.org}
+    restart: unless-stopped
+    depends_on:
+      omitless:
+        condition: service_healthy
+    # 默认只绑定本机；服务器由 HTTPS 反向代理转发，端口在 .env 中避开 80/443
+    ports:
+      - "${OMITLESS_WEB_BIND:-127.0.0.1}:${OMITLESS_WEB_PORT:-80}:80"
+    logging: *default-logging
+
+volumes:
+  omitless-postgres-data:
+  omitless-qdrant-storage:
+  omitless-server-data:

@@ -1,0 +1,29 @@
+{
+  "id": "cn-air-caac-power-bank-3c",
+  "title": "民航局：禁止旅客携带无3C标识及被召回的充电宝乘坐境内航班",
+  "kind": "official_rule",
+  "authority": "中国民用航空局",
+  "transportation": "AIR",
+  "carrier_code": "",
+  "source_url": "https://www.caac.gov.cn/XWZX/MHYW/202506/t20250626_227805.html",
+  "archive_url": null,
+  "document_version": "2025-06-26 民航要闻",
+  "effective_from": "2025-06-28",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "3d8b3b306f738912b3e480c9cabeb26cb3a0b08e33ac17c4fb69051b11c04a6c",
+  "entries": [
+    {
+      "id": "3c-recall",
+      "section": "民航要闻",
+      "article": "正文第一段",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "日前，为切实保障航空运行安全，民航局发布紧急通知，自6月28日起禁止旅客携带没有3C标识、3C标识不清晰、被召回型号或批次的充电宝乘坐境内航班。"
+    }
+  ]
+}

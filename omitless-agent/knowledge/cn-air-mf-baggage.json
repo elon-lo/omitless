@@ -1,0 +1,39 @@
+{
+  "id": "cn-air-mf-baggage",
+  "title": "厦门航空行李运输规定",
+  "kind": "official_rule",
+  "authority": "厦门航空",
+  "transportation": "AIR",
+  "carrier_code": "MF",
+  "source_url": "https://rescms.xiamenair.cn/brandnew_CN/channels/154.html",
+  "archive_url": null,
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "ec28afa72ee08a704e36a3512b509952a087cf243afcd6f2ebfc33f587128953",
+  "entries": [
+    {
+      "id": "carry-on",
+      "section": "非托运行李",
+      "article": "国内及国际航线",
+      "page": null,
+      "topics": [
+        "BAGGAGE"
+      ],
+      "text": "非托运行李\n国内及国际航线\n舱位/旅客类别\n件数限制\n重量限制\n体积限制\n头等舱\n2件\n不超过8千克（17磅）\n长、宽、高三边分别不得超过55厘米（22英寸）、40厘米（16英寸）、20厘米（8英寸）\n商务舱\n2件\n经济舱\n1件"
+    },
+    {
+      "id": "free-checked",
+      "section": "托运行李",
+      "article": "免费行李额 国内(不含港澳台)",
+      "page": null,
+      "topics": [
+        "BAGGAGE"
+      ],
+      "text": "免费行李额\n国内(不含港澳台)\n舱位/旅客类别\n免费行李额\n头等舱\n40千克\n商务舱\n30千克\n经济舱\n20千克\n儿童或占座婴儿\n同成人旅客免费行李额\n不占座婴儿\n无免费行李额"
+    }
+  ]
+}

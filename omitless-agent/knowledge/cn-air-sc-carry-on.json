@@ -1,0 +1,29 @@
+{
+  "id": "cn-air-sc-carry-on",
+  "title": "山东航空手提行李",
+  "kind": "official_rule",
+  "authority": "山东航空",
+  "transportation": "AIR",
+  "carrier_code": "SC",
+  "source_url": "https://www.sda.cn/baggageServe/",
+  "archive_url": null,
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "794e922ec3a07fb04f424dfa9b626b62f9cf6eae8ba4fe628ef1ff2b4be7bc24",
+  "entries": [
+    {
+      "id": "allowance",
+      "section": "手提行李",
+      "article": "重量限制、体积限制",
+      "page": null,
+      "topics": [
+        "BAGGAGE"
+      ],
+      "text": "每位头等舱、公务舱旅客可携带两件非托运行李，每件不超过8KG（17磅）。每位经济舱旅客可携带一件非托运行李，重量不超过5KG（11磅）。体积限制每件非托运行李长、宽、高三边不得超过55CM（22英寸）、40CM（16英寸）、20CM（8英寸），并能置于旅客的前排座椅下或封闭式行李架内。"
+    }
+  ]
+}

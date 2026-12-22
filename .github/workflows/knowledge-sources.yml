@@ -1,0 +1,78 @@
+name: Knowledge Sources
+
+# 每周抓取知识卡的官方原文，逐条核对摘录是否仍逐字出现；发现 MISSING 时开 Issue
+on:
+  schedule:
+    # 每周一 09:00（北京时间）
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check Official Sources
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: |
+            omitless-agent/requirements.txt
+            omitless-agent/requirements-dev.txt
+
+      - name: Install dependencies
+        working-directory: ./omitless-agent
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements-dev.txt
+
+      # 退出码 1 表示有 MISSING；UNREACHABLE 不算失败，境外运行环境访问部分国内官网不稳定
+      - name: Run source check
+        id: check
+        working-directory: ./omitless-agent
+        run: |
+          set +e
+          python evaluation/check_sources.py | tee "$RUNNER_TEMP/report.txt"
+          echo "status=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+
+      - name: Open issue for missing entries
+        if: steps.check.outputs.status == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh label create knowledge-source --color B60205 --description "官方原文核对发现摘录不一致" --force
+          open=$(gh issue list --label knowledge-source --state open --json number --jq 'length')
+          if [ "$open" != "0" ]; then
+            echo "已有未关闭的原文核对 Issue，不重复创建"
+            exit 0
+          fi
+          {
+            echo "每周原文核对发现部分知识卡条目在官方原文中找不到，可能是官方规则已修订或页面改版。"
+            echo "请按 omitless-agent/knowledge/README.md 的流程核对并更新知识卡，处理完后关闭本 Issue。"
+            echo
+            echo '```text'
+            cat "$RUNNER_TEMP/report.txt"
+            echo '```'
+            echo
+            echo "运行记录：${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          } > "$RUNNER_TEMP/issue.md"
+          gh issue create --title "知识卡原文核对发现 MISSING" --label knowledge-source --body-file "$RUNNER_TEMP/issue.md"
+
+      - name: Fail on unexpected error
+        if: steps.check.outputs.status != '0' && steps.check.outputs.status != '1'
+        run: |
+          echo "原文核对脚本异常退出，退出码 ${{ steps.check.outputs.status }}"
+          exit 1

@@ -1,0 +1,29 @@
+{
+  "id": "cn-air-mu-carry-on",
+  "title": "中国东方航空随身携带行李",
+  "kind": "official_rule",
+  "authority": "中国东方航空",
+  "transportation": "AIR",
+  "carrier_code": "MU",
+  "source_url": "https://global.ceair.com/global/static/Announcement/BaggageService/CarryingLuggageWithYou/",
+  "archive_url": null,
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "95a1313fe32965e8e9f53198fa2d77d3fa9ba05a9a3e97c30f2d0b01ecee70a2",
+  "entries": [
+    {
+      "id": "domestic-allowance",
+      "section": "随身携带行李",
+      "article": "第1条 国内航班非托运行李额",
+      "page": null,
+      "topics": [
+        "BAGGAGE"
+      ],
+      "text": "1、每位旅客（婴儿旅客除外）可享受的非托运行李额如下：\n非托运行李\n航班类型\n搭乘舱位\n行李数量限制\n重量限制（每件）\n携带物品体积\n国内航班\n头等舱\n2\n≤10kg\nA≤55CM（22英寸）\nB≤40CM（16英寸）\nC≤20CM（8英寸）\n豪华公务舱、公务舱\n2\n≤8kg\n超级经济舱、经济舱\n1"
+    }
+  ]
+}

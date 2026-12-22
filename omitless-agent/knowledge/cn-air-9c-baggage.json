@@ -1,0 +1,39 @@
+{
+  "id": "cn-air-9c-baggage",
+  "title": "春秋航空行李规定",
+  "kind": "official_rule",
+  "authority": "春秋航空",
+  "transportation": "AIR",
+  "carrier_code": "9C",
+  "source_url": "https://flights.ch.com/baggage-rule",
+  "archive_url": null,
+  "document_version": "官网页面（访问于 2026-10-15）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "dfbfb0182cd680ab854d2cd25e040aba9ed75ec1fbf161ffb44c59ecad3ac20e",
+  "entries": [
+    {
+      "id": "carry-on-policy",
+      "section": "一、手提行李政策",
+      "article": "机票等级与手提行李",
+      "page": null,
+      "topics": [
+        "BAGGAGE"
+      ],
+      "text": "一、手提行李政策\n机票等级\n可带入客舱最大重量\n可带入客舱最大尺寸\n超惠飞\n优选飞\n免费一件7KG手提行李\n20*30*40cm（不含轮/拉杆/把手尺寸，约14寸以下）\n尊享飞\n免费一件10KG手提行李\n20*40*55cm（不含轮/拉杆/把手尺寸）"
+    },
+    {
+      "id": "carry-on-rules",
+      "section": "三、随身携带行李",
+      "article": "第1条",
+      "page": null,
+      "topics": [
+        "BAGGAGE"
+      ],
+      "text": "1、成人、儿童及占座婴儿旅客乘客均可免费携带一件经过安检的随身携带行李（注：婴儿旅客无免费行李）。"
+    }
+  ]
+}

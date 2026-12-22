@@ -1,0 +1,38 @@
+[project]
+name = "omitless-agent"
+version = "0.1.0"
+requires-python = ">=3.10"
+# 依赖只在 requirements.txt（运行时，镜像安装）和 requirements-dev.txt（加测试工具）中声明
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = [
+  "E",
+  "W",
+  "F",
+  "I",
+  "B",
+  "UP",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["omitless_agent", "fake_providers", "evaluate_generation"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Header"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+

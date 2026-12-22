@@ -1,0 +1,163 @@
+{
+  "id": "cn-rail-prohibited-items",
+  "title": "铁路旅客禁止、限制携带和托运物品目录",
+  "kind": "official_rule",
+  "authority": "国家铁路局、公安部",
+  "transportation": "TRAIN",
+  "carrier_code": "",
+  "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/202205/t20220527_326566.shtml",
+  "archive_url": null,
+  "document_version": "国家铁路局 公安部公告第1号",
+  "effective_from": "2022-07-01",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "786621894709092e0e8d7beccb49af3459cdaa69f8505839b89be5deb2e5d90d",
+  "entries": [
+    {
+      "id": "controlled-knives",
+      "section": "一、禁止携带、托运的物品",
+      "article": "（三）管制器具 1．管制刀具",
+      "page": null,
+      "topics": [
+        "SHARP"
+      ],
+      "text": "1．管制刀具：根据《管制刀具分类与安全要求》（GA1334-2016），认定为管制刀具的专用刀具（匕首、刺刀、佩刀、三棱刮刀、猎刀、加长弹簧折叠刀等）、特殊厨用刀具（加长砍骨刀、加长西瓜刀、加长分刀、剔骨刀、屠宰刀、多用刀等）、开刃的武术与工艺礼品刀具（武术刀、剑等），以及其他管制刀具（超过GA/T1335《日用刀具分类与安全要求》规定的尺寸规格限制要求的各种刀具）。"
+    },
+    {
+      "id": "compressed-gas",
+      "section": "一、禁止携带、托运的物品",
+      "article": "（四）易燃易爆物品 1．压缩气体和液化气体",
+      "page": null,
+      "topics": [
+        "FIRE",
+        "CAMPING"
+      ],
+      "text": "1．压缩气体和液化气体：氢气、甲烷、乙烷、环氧乙烷、二甲醚、丁烷、天然气、乙烯、氯乙烯、丙烯、乙炔（溶于介质的）、一氧化碳、液化石油气、氟利昂、氧气（供病人吸氧的袋装医用氧气除外）、水煤气等。"
+    },
+    {
+      "id": "flammable-liquids",
+      "section": "一、禁止携带、托运的物品",
+      "article": "（四）易燃易爆物品 2．易燃液体",
+      "page": null,
+      "topics": [
+        "FIRE",
+        "ALCOHOL"
+      ],
+      "text": "2.易燃液体：汽油（包括甲醇汽油、乙醇汽油）、煤油、柴油、苯、酒精、酒精体积百分含量大于70%或者标志不清晰的酒类饮品、1,2-环氧丙烷、二硫化碳、甲醇、丙酮、乙醚、油漆、稀料、松香油等。"
+    },
+    {
+      "id": "flammable-solids",
+      "section": "一、禁止携带、托运的物品",
+      "article": "（四）易燃易爆物品 3．易燃固体",
+      "page": null,
+      "topics": [
+        "FIRE",
+        "CAMPING"
+      ],
+      "text": "3.易燃固体：红磷、闪光粉、固体酒精、赛璐珞、发泡剂H、偶氮二异庚腈等。"
+    },
+    {
+      "id": "sharp",
+      "section": "二、禁止随身携带但可以托运的物品",
+      "article": "（一）锐器",
+      "page": null,
+      "topics": [
+        "SHARP"
+      ],
+      "text": "（一）锐器：菜刀、水果刀、剪刀、美工刀、雕刻刀、裁纸刀等日用刀具（刀刃长度超过60毫米）；手术刀、刨刀、铣刀等专业刀具；刀、矛、戟等器械。"
+    },
+    {
+      "id": "blunt",
+      "section": "二、禁止随身携带但可以托运的物品",
+      "article": "（二）钝器",
+      "page": null,
+      "topics": [
+        "SHARP",
+        "SPORTS"
+      ],
+      "text": "（二）钝器：棍棒、球棒、桌球杆、曲棍球杆等。"
+    },
+    {
+      "id": "tools",
+      "section": "二、禁止随身携带但可以托运的物品",
+      "article": "（三）工具农具",
+      "page": null,
+      "topics": [
+        "SHARP"
+      ],
+      "text": "（三）工具农具：钻机、凿、锥、锯、斧头、焊枪、射钉枪、锤、冰镐、耙、铁锹、镢头、锄头、农用叉、镰刀、铡刀等。"
+    },
+    {
+      "id": "other-checked",
+      "section": "二、禁止随身携带但可以托运的物品",
+      "article": "（四）其他",
+      "page": null,
+      "topics": [
+        "SHARP"
+      ],
+      "text": "（四）其他：反曲弓、复合弓等非机械弓箭类器材，消防灭火枪，飞镖、弹弓，不超过50毫升的防身喷剂等。"
+    },
+    {
+      "id": "alcohol",
+      "section": "三、限制随身携带的物品",
+      "article": "（一）",
+      "page": null,
+      "topics": [
+        "ALCOHOL"
+      ],
+      "text": "包装密封完好、标志清晰且酒精体积百分含量大于或者等于24%、小于或者等于70%的酒类饮品累计不超过3000毫升。"
+    },
+    {
+      "id": "flammable-toiletries",
+      "section": "三、限制随身携带的物品",
+      "article": "（二）",
+      "page": null,
+      "topics": [
+        "LIQUID"
+      ],
+      "text": "香水、花露水、喷雾、凝胶等含易燃成分的非自喷压力容器日用品，单体容器容积不超过100毫升，每种限带1件。"
+    },
+    {
+      "id": "nail-polish",
+      "section": "三、限制随身携带的物品",
+      "article": "（三）",
+      "page": null,
+      "topics": [
+        "LIQUID"
+      ],
+      "text": "指甲油、去光剂累计不超过50毫升。"
+    },
+    {
+      "id": "aerosols",
+      "section": "三、限制随身携带的物品",
+      "article": "（四）",
+      "page": null,
+      "topics": [
+        "LIQUID"
+      ],
+      "text": "冷烫精、染发剂、摩丝、发胶、杀虫剂、空气清新剂等自喷压力容器，单体容器容积不超过150毫升，每种限带1件，累计不超过600毫升。"
+    },
+    {
+      "id": "matches-lighters",
+      "section": "三、限制随身携带的物品",
+      "article": "（五）",
+      "page": null,
+      "topics": [
+        "FIRE"
+      ],
+      "text": "安全火柴不超过2小盒，普通打火机不超过2个。"
+    },
+    {
+      "id": "battery",
+      "section": "三、限制随身携带的物品",
+      "article": "（六）",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "标志清晰的充电宝、锂电池，单块额定能量不超过100Wh，含有锂电池的电动轮椅除外。"
+    }
+  ]
+}

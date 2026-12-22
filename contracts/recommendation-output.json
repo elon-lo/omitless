@@ -1,0 +1,121 @@
+{
+  "items": [
+    {
+      "section": "ESSENTIAL_CARRY",
+      "name": "身份证",
+      "category": "ID_CARD",
+      "quantity": 2,
+      "recommendationNote": "每位成人1张，用于铁路或航空出行身份核验",
+      "audience": ["ADULT"],
+      "citations": []
+    }
+  ],
+  "complianceNotices": [
+    {
+      "title": "充电宝与锂电池携带限制",
+      "text": "充电宝和备用锂电池只能随身携带，不得托运",
+      "citations": [
+        {
+          "sourceId": "cn-air-caac-restricted-items-battery",
+          "title": "民航旅客限制随身携带或托运物品目录",
+          "sourceUrl": "https://www.caac.gov.cn/XXGK/XXGK/TZTG/201612/P020161213519957158902.pdf",
+          "section": "二、随身携带或者作为行李托运有限定条件的物品",
+          "article": "（三）禁止作为行李托运且随身携带有限定条件的物品",
+          "page": "3"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "充电宝额定能量限制",
+      "text": "AI 摘要未通过官方原文核对，请直接查看下方所引原文。",
+      "citations": [
+        {
+          "sourceId": "cn-air-caac-restricted-items-battery",
+          "title": "民航旅客限制随身携带或托运物品目录",
+          "sourceUrl": "https://www.caac.gov.cn/XXGK/XXGK/TZTG/201612/P020161213519957158902.pdf",
+          "section": "二、随身携带或者作为行李托运有限定条件的物品",
+          "article": "（三）禁止作为行李托运且随身携带有限定条件的物品",
+          "page": "3"
+        }
+      ],
+      "verified": false
+    }
+  ],
+  "packingTips": [],
+  "weather": {
+    "schemaVersion": 3,
+    "provider": "qweather",
+    "daily": {
+      "status": "SUCCESS",
+      "data": [
+        {
+          "date": "2026-09-24",
+          "conditionDay": "晴",
+          "conditionNight": "晴",
+          "tempMin": 18,
+          "tempMax": 27,
+          "precipitationMm": 0,
+          "precipitationProbability": 0.05,
+          "uvIndexMax": 6
+        },
+        {
+          "date": "2026-09-25",
+          "conditionDay": "多云",
+          "conditionNight": "小雨",
+          "tempMin": 19,
+          "tempMax": 26,
+          "precipitationMm": 1.2,
+          "precipitationProbability": 0.4,
+          "uvIndexMax": 4
+        }
+      ]
+    },
+    "alerts": {
+      "status": "SUCCESS",
+      "data": [
+        {
+          "id": "10101010020260925080000000000",
+          "title": "三亚市气象台发布大风蓝色预警",
+          "severity": "minor",
+          "color": "blue",
+          "description": "预计 25 日沿海陆地将出现 6 级阵风",
+          "instruction": "注意防风，减少户外停留",
+          "effectiveAt": "2026-09-25T08:00:00+08:00",
+          "expiresAt": "2026-09-25T20:00:00+08:00"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "cn-air-caac-restricted-items-battery",
+      "title": "民航旅客限制随身携带或托运物品目录",
+      "authority": "中国民用航空局",
+      "transportation": "AIR",
+      "carrierCode": null,
+      "sourceUrl": "https://www.caac.gov.cn/XXGK/XXGK/TZTG/201612/P020161213519957158902.pdf",
+      "documentVersion": "民航公告〔2016〕6号",
+      "reviewedAt": "2026-10-15",
+      "excerpt": "充电宝、锂电池禁止作为行李托运，随身携带时有以下限定条件（电动轮椅使用的锂电池另有规定）：1.标识全面清晰，额定能量小于或等于100Wh；2.当额定能量大于100Wh、小于或等于160Wh时必须经航空公司批准且每人限带两块。"
+    }
+  ],
+  "degradationCodes": ["NOTICE_UNVERIFIED"],
+  "generationMeta": {
+    "model": "deepseek-flash",
+    "inputTokens": 3120,
+    "outputTokens": 1460,
+    "durationMs": 18250,
+    "repairCount": 0,
+    "correctedSourceIds": [],
+    "ruleAdjustments": [],
+    "removedNoteSentences": [],
+    "droppedNotices": [
+      {
+        "title": "充电宝额定能量限制",
+        "reason": "合规提醒「充电宝额定能量限制」中的数字 20000mAh 在所引官方原文中找不到，数字、单位和条件须照抄原文",
+        "action": "DEGRADED"
+      }
+    ]
+  }
+}

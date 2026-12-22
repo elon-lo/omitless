@@ -1,0 +1,53 @@
+# IntelliJ IDEA
+.idea/
+.claude/settings.local.json
+*.iml
+*.iws
+*.ipr
+out/
+
+# Build
+target/
+build/
+*.class
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+*.original
+
+# env / 密钥（密码与私钥不提交）
+.env
+.env-*
+certs/
+secrets/
+*.key
+*.pem
+
+# Node / 前端
+node_modules/
+omitless-web/dist/
+*.tsbuildinfo
+
+# 本地缓存与未入库原始资料
+.qdrant/
+.local/
+.fastembed-cache/
+omitless-agent/knowledge/raw/
+omitless-agent/evaluation/*-report.json
+omitless-server/evaluation/*-report.json
+
+# 诊断与临时脚本
+*.jsh
+__pycache__/
+*.py[cod]
+.playwright-cli/
+output/playwright/

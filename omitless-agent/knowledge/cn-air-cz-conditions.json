@@ -1,0 +1,49 @@
+{
+  "id": "cn-air-cz-conditions",
+  "title": "中国南方航空股份有限公司旅客、行李运输总条件（国内）",
+  "kind": "official_rule",
+  "authority": "中国南方航空",
+  "transportation": "AIR",
+  "carrier_code": "CZ",
+  "source_url": "https://www.csair.com/newh5/cn/tourguide/booking/orders/order/gnysztj/",
+  "archive_url": null,
+  "document_version": "2024年12月28日起生效并施行的版本",
+  "effective_from": "2024-12-28",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "ba945827dc01415cc55d39090ce1567b989e6aea4f24415ae79e98b65d89dc4e",
+  "entries": [
+    {
+      "id": "power-bank-use",
+      "section": "第四条 机上安全",
+      "article": "4.5.4.4 充电宝的禁用",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "充电宝在飞机上应全程处于关闭状态，不得在飞机上使用充电宝为设备充电，以及对充电宝充电。"
+    },
+    {
+      "id": "prohibited-battery",
+      "section": "第六条 行李",
+      "article": "6.2.6",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "锂含量超过8g的锂金属电池、额定能量超过160Wh的锂离子电池，或者标识不清、非个人自用目的锂电池设备和备用电池。"
+    },
+    {
+      "id": "no-checked-battery",
+      "section": "第六条 行李",
+      "article": "6.3 不得作为托运行李运输的物品",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "所有备用电池，包括锂电池、密封型电池、镍氢电池和干电池。其主要用途是对另一装置提供电能源的均应被视为备用电池，如充电宝；"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    name: Java Backend Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: maven
+
+      - name: Run Maven Tests & Architecture Checks
+        working-directory: ./omitless-server
+        run: mvn test
+
+  agent:
+    name: Python Agent Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: |
+            omitless-agent/requirements.txt
+            omitless-agent/requirements-dev.txt
+
+      - name: Install dependencies
+        working-directory: ./omitless-agent
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements-dev.txt
+
+      # 知识卡校验与检索指标自检都在 pytest 中
+      - name: Run Pytest suite
+        working-directory: ./omitless-agent
+        run: python -m pytest -q
+
+  frontend:
+    name: Frontend Tests & Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+          cache-dependency-path: omitless-web/package-lock.json
+
+      - name: Install dependencies
+        working-directory: ./omitless-web
+        run: npm ci
+
+      - name: Run Vitest unit tests
+        working-directory: ./omitless-web
+        run: npm run test
+
+      - name: Build production bundle
+        working-directory: ./omitless-web
+        run: npm run build

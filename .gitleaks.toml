@@ -1,0 +1,9 @@
+# gitleaks 配置：沿用默认规则，只屏蔽已核实的 generic-api-key 误报
+[extend]
+useDefault = true
+
+# 空值配置项会让规则跨行把下一个变量名当成密钥，变量名本身不是密钥
+[[allowlists]]
+description = "被误识别为密钥的环境变量名"
+targetRules = ["generic-api-key"]
+regexes = ['''^[A-Z][A-Z0-9_]*=?$''']

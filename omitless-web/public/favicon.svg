@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- 品牌主渐变：松林绿 #1d7355 -> 青绿 #0a7a8a -->
+    <linearGradient id="v1-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d7355" />
+      <stop offset="100%" stop-color="#0a7a8a" />
+    </linearGradient>
+    
+    <!-- 顶部高光弧面 -->
+    <linearGradient id="v1-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- 底层轻柔阴影 -->
+    <filter id="v1-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#072b20" flood-opacity="0.35" />
+    </filter>
+
+    <!-- 标志轻微立体投影 -->
+    <filter id="glyph-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#051f17" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- 阴影层与圆角底板 (Squircle) -->
+  <rect x="36" y="36" width="440" height="440" rx="108" fill="url(#v1-grad)" filter="url(#v1-shadow)" />
+  
+  <!-- 顶部内微光高光 -->
+  <rect x="36" y="36" width="440" height="440" rx="108" fill="url(#v1-rim)" stroke="rgba(255, 255, 255, 0.2)" stroke-width="2.5" />
+
+  <!-- 品牌核心图形：行李箱 + 对勾 (与 BrandMark 几何严格一致，光学校正微调) -->
+  <g transform="translate(48, 56) scale(17.33)" filter="url(#glyph-shadow)">
+    <!-- 拉手 -->
+    <path d="M9 6V4.6A1.6 1.6 0 0 1 10.6 3h2.8A1.6 1.6 0 0 1 15 4.6V6" 
+          fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- 箱体 -->
+    <rect x="3.5" y="6" width="17" height="14" rx="3" 
+          fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- 校验通过对勾 (少带多余、不漏必需) -->
+    <path d="m8.6 13.1 2.4 2.4 4.5-4.7" 
+          fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

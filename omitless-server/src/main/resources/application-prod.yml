@@ -1,0 +1,20 @@
+spring:
+  config:
+    activate:
+      on-profile: prod
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: ${POSTGRES_URL}
+    username: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: false
+
+omitless:
+  jwt:
+    secure: true
+  agent:
+    base-url: ${OMITLESS_AGENT_BASE_URL}
+    service-token: ${OMITLESS_INTERNAL_SERVICE_TOKEN}

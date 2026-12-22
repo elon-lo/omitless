@@ -1,0 +1,30 @@
+{
+  "id": "cn-air-ca-conditions",
+  "title": "中国国际航空旅客、行李运输总条件（2026年4月版）",
+  "kind": "official_rule",
+  "authority": "中国国际航空",
+  "transportation": "AIR",
+  "carrier_code": "CA",
+  "source_url": "https://www.airchina.com.cn/zh-CN/content/trans_conditions/lk-xlysztj2023n9yb/",
+  "archive_url": null,
+  "source_check": "manual",
+  "document_version": "旅客、行李运输总条件（2026年4月版）",
+  "effective_from": "2026-10-15",
+  "effective_to": null,
+  "reviewed_at": "2026-10-15",
+  "review_due": "2027-01-13",
+  "review_status": "approved",
+  "source_hash": "0ff681c4f1ccef32f2a905537f3ff22c6012284f0a81c4691cdfb47f064e3d61",
+  "entries": [
+    {
+      "id": "spare-battery",
+      "section": "第六条 行李运输",
+      "article": "6.3.8 备用电池、移动电源",
+      "page": null,
+      "topics": [
+        "BATTERY"
+      ],
+      "text": "便携式电子设备的备用电池（包括锂电池、镍氢电池及各类型干电池）、移动电源(包括充电宝和各类移动充电设备)只允许作为非托运行李运输，不得作为托运行李或夹入行李内托运。您携带的锂电池移动电源额定能量不得超过160Wh，而且不论额定能量大小，您最多只能携带2个。您携带的备用锂电池、锂电池移动电源合计不得超过8个，其中以下三类合计不得超过2个：额定能量大于100Wh、不超过160Wh的备用锂离子电池；锂含量大于2克、不超过8克的备用锂金属电池；额定能量大于100Wh、不超过160Wh的锂电池移动电源。严禁携带生产厂家召回的有安全缺陷的锂电池和标识不清，无法确认额定能量或锂金属含量的锂电池、锂电池移动电源。严禁携带非个人自用目的的锂电池移动电源。严禁在飞行的所有阶段，使用机上座位或飞机上的电源为锂电池移动电源充电，严禁使用锂电池移动电源为其他设备充电或供电，有启动开关的始终处于关闭状态。锂电池移动电源不放置在机舱的头顶行李架中，放置在机舱前方座椅下方的手提行李中，或其他指定的存放位置，如座椅后背口袋中。"
+    }
+  ]
+}
