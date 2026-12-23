@@ -185,3 +185,7 @@ Omitless 生成的清单与合规提醒仅供出行准备参考，不构成法�
 ## 许可证
 
 [MIT License](LICENSE)
+
+## 致谢
+
+感谢 [LINUX DO](https://linux.do) 社区的支持。
